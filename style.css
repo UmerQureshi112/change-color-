@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  transition: 0.5s;
+}
+
+h1 {
+  font-family: sans-serif;
+  margin-left: 5vw;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  padding: 23px 45px;
+  background-color: white;
+  color: black;
+  text-shadow: 0px 0px 1px black;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+/* ********** Blue conten ********* */
+
+#Blue {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#Blue::before {
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: blue;
+  color: white;
+  position: absolute;
+  z-index: -1;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+  transform-origin: left;
+}
+
+#Blue:hover::before {
+  transform: scaleX(1);
+}
+
+#Blue:hover {
+  text-shadow: 0px 0px 1px white;
+  color: white;
+}
+
+#Red {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* ********** Red conten ********* */
+
+#Red::before {
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: red;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+  transform-origin: left;
+  z-index: -1;
+}
+
+#Red:hover:before {
+  transform: scaleX(1);
+}
+
+#Red:hover {
+  text-shadow: 0px 0px 1px white;
+  color: white;
+}
+
+/* ********** Greeen conten ********* */
+
+#Green {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#Green::before {
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: green;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+  transform-origin: left;
+  z-index: -1;
+}
+
+#Green:hover:before {
+  transform: scaleX(1);
+}
+
+#Green:hover {
+  text-shadow: 0px 0px 1px white;
+  color: white;
+}
+
+/* ********** Orange conten ********* */
+
+#Orange {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#Orange::before {
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: orange;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+  transform-origin: left;
+  z-index: -1;
+}
+
+#Orange:hover:before {
+  transform: scaleX(1);
+}
+
+#Orange:hover {
+  text-shadow: 0px 0px 1px white;
+  color: white;
+}
+
+/* ********** white conten ********* */
+
+#White {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#White::before {
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: whitesmoke;
+  position: absolute;
+  z-index: -1;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+  transform-origin: left;
+}
+
+#White:hover::before {
+  transform: scaleX(1);
+}
+
+#White:hover {
+  color: black;
+}
